@@ -1,0 +1,9 @@
+{
+    "version": "v2",
+    "changes": [
+        "Added contact_name from onboarding",
+        "Added phone number",
+        "Added business emails",
+        "Added partner company"
+    ]
+}

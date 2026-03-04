@@ -1,0 +1,45 @@
+{
+    "account_id": "bens_electric",
+    "company_name": "Ben's Electric",
+    "business_hours": {
+        "days": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri"
+        ],
+        "start": "09:00",
+        "end": "17:00",
+        "timezone": "MST"
+    },
+    "office_address": "",
+    "services_supported": [
+        "EV charger installation",
+        "Hot tub wiring",
+        "Panel upgrades",
+        "Electrical service calls"
+    ],
+    "emergency_definition": [
+        "power outage",
+        "burning smell",
+        "sparking wires"
+    ],
+    "emergency_routing_rules": "Transfer immediately to technician",
+    "non_emergency_routing_rules": "Schedule service appointment",
+    "call_transfer_rules": {
+        "timeout": 20,
+        "retries": 2
+    },
+    "integration_constraints": "",
+    "after_hours_flow_summary": "Collect name, phone, address then route emergency",
+    "office_hours_flow_summary": "Collect issue and transfer to dispatcher",
+    "questions_or_unknowns": [],
+    "notes": "Generated from demo call",
+    "contact_name": "Shelley Manley",
+    "phone": "403-870-8494",
+    "emails": [
+        "info@benselectricsolutionsteam.com",
+        "gm_pressurewash@yahoo.ca"
+    ]
+}
